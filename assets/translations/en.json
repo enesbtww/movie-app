@@ -1,0 +1,72 @@
+{
+  "login_title": "Sign In",
+  "login_subtitle": "Sign in by entering your user information",
+  "email_hint": "E-mail",
+  "password_hint": "Password",
+  "forgot_password": "Forgot Password",
+  "login_button": "Sign In",
+  "no_account": "Don't have an account?",
+  "register_now": "Sign Up",
+  "error_all_fields_required": "Please fill in all fields.",
+  "error_token_not_received": "Login successful but token not received.",
+  "error_login_failed": "Login failed. Please try again.",
+
+  "register_title": "Create Account",
+  "register_subtitle": "Sign up by entering your user information",
+  "fullname_hint": "Full Name",
+  "confirm_password_hint": "Confirm Password",
+  "agreement_prefix": "I have read and agree to the ",
+  "agreement_link": "User Agreement.",
+  "agreement_suffix": " Please continue by reading this agreement.",
+  "register_button": "Sign Up",
+  "have_account": "Have an account?",
+  "login_now": "Sign In",
+  "error_fill_all_fields_and_agree": "Please fill in all fields and accept the agreement.",
+  "error_passwords_do_not_match": "Passwords do not match, please try again.",
+  "error_invalid_info_or_email_in_use": "Invalid information or this email is already in use.",
+  "error_server_error": "A server error occurred. Please try again.",
+  "agreement_dialog_title": "User Agreement",
+  "agreement_dialog_content": "This is a sample user agreement. You confirm that you are over 18 years of age and accept the terms of use. This project has been developed for the case study given by Nodelabs and does not collect any real data or serve any commercial purpose.",
+  "agreement_dialog_action": "I have read and agree",
+
+  "home_tab": "Home",
+  "profile_tab": "Profile",
+
+  "unknown_genre": "Unknown",
+  "no_title": "No Title",
+  "no_description": "No description.",
+
+  "token_not_found": "Token not found. Please log in again.",
+  "movie_load_error": "An error occurred while loading movies.",
+
+  "profile_title": "Profile",
+  "add_photo": "Add Photo",
+  "my_likes": "My Favorites",
+  "error_profile_load_failed": "Failed to load profile data.",
+  "limited_offer": "Limited Offer",
+  "username_fallback": "Username",
+  "user_id_prefix": "ID: ",
+
+  "logout": "Log Out",
+
+  "add_photo_title": "Profile Detail",
+  "upload_photo_header": "Upload Photo",
+  "upload_photo_subtitle": "You can upload an image\nfor your profile picture",
+  "continue_button": "Continue",
+  "skip_button": "Skip",
+
+  "offer_sheet_subtitle": "Get bonuses and unlock new episodes by choosing a token package!",
+  "offer_sheet_bonus_title": "Bonuses You Will Receive",
+  "bonus_item_premium": "Premium\nAccount",
+  "bonus_item_matches": "More\nMatches",
+  "bonus_item_boost": "Boost\nProfile",
+  "bonus_item_likes": "More\nLikes",
+  "offer_sheet_select_package": "Select a token package to unlock",
+  "see_all_tokens_button": "See All Tokens",
+
+  "read_more": "Read More",
+  "show_less": " Show Less",
+
+  "tokens_label": "Tokens",
+  "per_week_label": "Per week"
+}

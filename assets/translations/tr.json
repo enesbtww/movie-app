@@ -1,0 +1,72 @@
+{
+  "login_title": "Giriş Yap",
+  "login_subtitle": "Kullanıcı bilgilerini girerek giriş yap",
+  "email_hint": "E-posta",
+  "password_hint": "Şifre",
+  "forgot_password": "Şifremi Unuttum",
+  "login_button": "Giriş Yap",
+  "no_account": "Bir hesabın yok mu?",
+  "register_now": "Kayıt Ol",
+  "error_all_fields_required": "Lütfen tüm alanları doldurun.",
+  "error_token_not_received": "Giriş başarılı fakat token alınamadı.",
+  "error_login_failed": "Giriş başarısız. Lütfen tekrar deneyin.",
+
+  "register_title": "Hesap Oluştur",
+  "register_subtitle": "Kullanıcı bilgilerini girerek kaydol",
+  "fullname_hint": "Ad Soyad",
+  "confirm_password_hint": "Şifreyi Onayla",
+  "agreement_prefix": "Kullanıcı sözleşmesini",
+  "agreement_link": " Okudum ve Kabul ediyorum.",
+  "agreement_suffix": " Bu sözleşmeyi okuyarak devam ediniz lütfen.",
+  "register_button": "Kaydol",
+  "have_account": "Hesabın var mı?",
+  "login_now": "Giriş Yap",
+  "error_fill_all_fields_and_agree": "Lütfen tüm alanları doldurun ve sözleşmeyi onaylayın.",
+  "error_passwords_do_not_match": "Şifreler uyuşmuyor, lütfen tekrar dene.",
+  "error_invalid_info_or_email_in_use": "Geçersiz bilgi veya bu e-posta zaten kullanılıyor.",
+  "error_server_error": "Bir sunucu hatası oluştu. Lütfen tekrar deneyin.",
+  "agreement_dialog_title": "Kullanıcı Sözleşmesi",
+  "agreement_dialog_content": "Bu bir örnek kullanıcı sözleşmesidir. 18 yaşınızı doldurduğunuzu ve kullanım koşullarını kabul ettiğinizi onaylamış bulunuyorsunuz. Bu proje, Nodelabs tarafından verilen vaka çalışması için geliştirilmiştir ve herhangi bir gerçek veri toplamaz veya ticari amaç gütmez.",
+  "agreement_dialog_action": "Okudum ve kabul ediyorum",
+
+  "home_tab": "Anasayfa",
+  "profile_tab": "Profil",
+
+  "unknown_genre": "Bilinmiyor",
+  "no_title": "Başlık Yok",
+  "no_description": "Açıklama yok.",
+
+  "token_not_found": "Token bulunamadı. Lütfen tekrar giriş yapın.",
+  "movie_load_error": "Filmler yüklenirken bir hata oluştu.",
+
+  "profile_title": "Profil",
+  "add_photo": "Fotoğraf Ekle",
+  "my_likes": "Beğendiklerim",
+  "error_profile_load_failed": "Profil verileri yüklenemedi.",
+  "limited_offer": "Sınırlı Teklif",
+  "username_fallback": "Kullanıcı Adı",
+  "user_id_prefix": "ID: ",
+
+  "logout": "Oturumu Kapat",
+
+  "add_photo_title": "Profil Detayı",
+  "upload_photo_header": "Fotoğraf Yükle",
+  "upload_photo_subtitle": "Profil fotoğrafın için görsel\nyükleyebilirsin",
+  "continue_button": "Devam Et",
+  "skip_button": "Atla",
+
+  "offer_sheet_subtitle": "Jeton paketini seçerek bonus kazanın ve yeni bölümlerin kilidini açın!",
+  "offer_sheet_bonus_title": "Alacağınız Bonuslar",
+  "bonus_item_premium": "Premium\nHesap",
+  "bonus_item_matches": "Daha Fazla\nEşleşme",
+  "bonus_item_boost": "Öne\nÇıkarma",
+  "bonus_item_likes": "Daha Fazla\nBeğeni",
+  "offer_sheet_select_package": "Kilidi açmak için bir jeton paketi seçin",
+  "see_all_tokens_button": "Tüm Jetonları Gör",
+
+  "read_more": "Devamını Oku",
+  "show_less": " Gizle",
+
+  "tokens_label": "Jeton",
+  "per_week_label": "Başına haftalık"
+}
