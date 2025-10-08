@@ -1,16 +1,33 @@
-# movie_projectt
+# Movie App - Flutter Case Study
 
-A new Flutter project.
+Bu proje, bir iş başvurusu süreci kapsamında geliştirilmiş, bir film uygulamasıdır. Uygulama, modern Flutter pratikleri, profesyonel bir dosya mimarisi ve çift dil desteği gibi özellikleri barındırmaktadır.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Temel Özellikler
 
-A few resources to get you started if this is your first Flutter project:
+- **Kimlik Doğrulama:** E-posta ve şifre ile kullanıcı girişi ve kaydı.
+- **Ana Sayfa:** Filmlerin listelendiği, kaydırılabilir ana akış.
+- **Favori Sistemi:** Filmleri favorilere ekleme/çıkarma ve anında UI güncellemesi.
+- **Profil Sayfası:** Kullanıcı bilgilerini ve favorilenen filmleri gösteren dinamik profil ekranı.
+- **Dil Desteği (Localization):** Türkçe ve İngilizce dilleri arasında anında geçiş yapabilme.
+- **Animasyon:** Lottie ile zenginleştirilmiş giriş ekranı.
+- **Özel Tasarım:** Tasarıma sadık kalınarak kodlanmış custom bottom sheet, navigasyon barı ve diğer tüm bileşenler.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kullanılan Teknolojiler
+
+- **Flutter & Dart:** Ana geliştirme platformu.
+- **Dio:** API istekleri için kullanılan modern HTTP istemcisi.
+- **easy_localization:** Çift dil desteği için kullanıldı.
+- **flutter_secure_storage:** Güvenli token saklama için kullanıldı.
+- **lottie:** JSON tabanlı animasyonlar için kullanıldı.
+
+---
+
+## Projeyi Çalıştırma
+
+1. Projeyi klonlayın: `git clone <repository_url>`
+2. Gerekli paketleri indirin: `flutter pub get`
+3. Projeyi çalıştırın: `flutter run`
