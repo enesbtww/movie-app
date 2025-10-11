@@ -3,8 +3,6 @@ import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:dio/dio.dart';
-
-// GÜNCELLEME: Yeni sabit dosyalarını import ettik.
 import '../../../core/constants/app_colors.dart';
 import '../../../core/constants/app_paddings.dart';
 import '../../../core/constants/app_radius.dart';
@@ -125,7 +123,6 @@ class _RegisterViewState extends State<RegisterView> {
       context: context,
       builder: (BuildContext context) {
         return AlertDialog(
-          // GÜNCELLEME: Renkler ve stiller sabitlerden çağrıldı.
           backgroundColor: AppColors.darkBackground.withOpacity(0.9),
           title: Text('agreement_dialog_title'.tr(), style: const TextStyle(color: AppColors.white)),
           content: SingleChildScrollView(
@@ -151,7 +148,6 @@ class _RegisterViewState extends State<RegisterView> {
   Widget build(BuildContext context) {
     return Container(
       decoration: const BoxDecoration(
-        // GÜNCELLEME: Renkler AppColors'tan çağrıldı.
         gradient: LinearGradient(
           colors: [AppColors.darkRed, AppColors.darkBackground],
           begin: Alignment.topCenter,
@@ -164,14 +160,12 @@ class _RegisterViewState extends State<RegisterView> {
         body: SafeArea(
           child: SingleChildScrollView(
             child: Padding(
-              // GÜNCELLEME: Padding AppPaddings'ten çağrıldı.
               padding: const EdgeInsets.all(AppPaddings.page),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Image.asset('assets/images/logo.png', height: 100),
                   const SizedBox(height: AppPaddings.page),
-                  // GÜNCELLEME: TextStyle AppTextStyles'tan çağrıldı.
                   Text('register_title'.tr(), textAlign: TextAlign.center, style: AppTextStyles.headlineLarge),
                   const SizedBox(height: AppPaddings.small),
                   Text('register_subtitle'.tr(), textAlign: TextAlign.center, style: AppTextStyles.bodyLarge),
@@ -239,7 +233,7 @@ class _RegisterViewState extends State<RegisterView> {
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.primaryRed,
                       minimumSize: const Size(double.infinity, 56),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(AppRadius.card)), // 16px
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(AppRadius.card)), 
                     ),
                     child: _isLoading ? const CircularProgressIndicator(color: AppColors.white) : Text('register_button'.tr(), style: AppTextStyles.button),
                   ),
