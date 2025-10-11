@@ -1,4 +1,3 @@
-// DEĞİŞİKLİK: Gerekli paket import edildi.
 import 'package:easy_localization/easy_localization.dart';
 import 'dart:io';
 import 'package:flutter/material.dart';
